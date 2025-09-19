@@ -1,4 +1,3 @@
--- Analysis Questions
 -- 1. EMPLOYEE INSIGHTS
 -- How many unique employees are currently in the system?
 SELECT COUNT(DISTINCT emp_ID) AS total_employees FROM Employee;
